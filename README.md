@@ -7,6 +7,7 @@
 <h2 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=A3B1CF&center=true&vCenter=true&width=500&height=40&lines=%3E+ABOUT+ME" alt="About Me" />
 </h2>
+
 <p align="center">
   <sub>▫ ▪ ▫ ─────── ✦ ─────── ▫ ▪ ▫</sub>
 </p>
@@ -14,6 +15,12 @@
 <p align="center">
   <i>Building with AI, one late night at a time.</i><br/>
   <sub>Neural nets, coffee, and a quiet desk 🌙</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=22ioy4cb7ikbpfwqidhltidsa&cover_image=true&theme=natemoo-re&show_offline=false&background_color=525b80&interchange=false&profanity=false&hide_remaster=false&bar_color=c4abc3&bar_color_cover=false">
+  </a>
 </p>
 
 <p align="center">
@@ -115,7 +122,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" />
 </picture>
 
 <div align="center">
