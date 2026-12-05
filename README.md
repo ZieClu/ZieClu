@@ -1,82 +1,129 @@
-<!-- HEADER TYPING ANIMATION IN PARROT PINK & LILAC -->
 <h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=DF96A1&center=true&vCenter=true&width=500&lines=Hey+%F0%9F%91%8B+I'm+N;Late-Night+Coder+%26+Builder;Welcome+to+my+digital+workspace+%E2%9C%A8" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=1200&color=8EA6E0&center=true&vCenter=true&width=700&height=70&lines=Hello!+I'm+Zie!;Welcome+to+my+lil+corner!" alt="Hello! I'm Zie!" />
 </h1>
 
-<!-- LOFI PIXEL DESK BANNER -->
+<img src="https://i.pinimg.com/originals/f9/57/6f/f9576fca9fc8ef79976a1d6327bbe9ae.gif" alt="Banner" width="100%" />
+
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=A3B1CF&center=true&vCenter=true&width=500&height=40&lines=%3E+ABOUT+ME" alt="About Me" />
+</h2>
 <p align="center">
-  <img src="https://i.pinimg.com/originals/f9/57/6f/f9576fca9fc8ef79976a1d6327bbe9ae.gif" alt="Lofi Night Desk Banner" width="100%" />
-</p>
-
-<!-- CUSTOM WAVE DIVIDER IN PURPLE NAVY -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=525B80&height=40&section=header" width="100%"/>
-
-## 📌 About Me
-- 🌙 **Currently:** Building cool things late at night with lofi beats on repeat.
-- 💻 **Focus:** Full-stack web development, clean UI/UX, and scalable backend systems.
-- 🌱 **Exploring:** Cloud infrastructure, DevOps automation, and creative coding.
-- ⚡ **Fun fact:** *✏️ Add your own personal fun fact or bio line here!*
-
----
-
-## 📊 GitHub Stats & Activity
-<p align="center">
-  <!-- GitHub Stats Card Styled with Palette -->
-  <img src="https://github-readme-stats.vercel.app/api?username=zieclu&show_icons=true&bg_color=1A1E2E&title_color=DF96A1&icon_color=C4ABC3&text_color=A3B1CF&border_color=525B80&hide_border=false" alt="GitHub Stats" width="49%" />
-  
-  <!-- GitHub Streak Card Styled with Palette -->
-  <img src="https://streak-stats.demolab.com/?user=zieclu&background=1A1E2E&border=525B80&stroke=525B80&ring=DF96A1&fire=DF96A1&currStreakNum=C4ABC3&sideNums=C4ABC3&currStreakLabel=DF96A1&sideLabels=A3B1CF&dates=9E9DBD" alt="GitHub Streak" width="49%" />
+  <sub>▫ ▪ ▫ ─────── ✦ ─────── ▫ ▪ ▫</sub>
 </p>
 
 <p align="center">
-  <!-- Top Languages Card -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zieclu&layout=compact&bg_color=1A1E2E&title_color=DF96A1&text_color=A3B1CF&border_color=525B80" alt="Top Languages" width="48%" />
+  <i>Building with AI, one late night at a time.</i><br/>
+  <sub>Neural nets, coffee, and a quiet desk 🌙</sub>
 </p>
 
 <p align="center">
-  <!-- Activity Graph Styled with Palette -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zieclu&bg_color=1A1E2E&color=C4ABC3&line=DF96A1&point=A3B1CF&area=true&area_color=525B80&hide_border=false&border_color=525B80" alt="Activity Graph" width="98%" />
+  <sub>▫ ▪ ▫ ─────── ✦ ─────── ▫ ▪ ▫</sub>
 </p>
 
----
-
-## 🛠️ Tech Stack & Tools
-
-### `01.` Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-525B80?style=for-the-badge&logo=javascript&logoColor=DF96A1" />
-  <img src="https://img.shields.io/badge/TypeScript-525B80?style=for-the-badge&logo=typescript&logoColor=DF96A1" />
-  <img src="https://img.shields.io/badge/Python-525B80?style=for-the-badge&logo=python&logoColor=DF96A1" />
-  <img src="https://img.shields.io/badge/Java-525B80?style=for-the-badge&logo=openjdk&logoColor=DF96A1" />
-  <img src="https://img.shields.io/badge/C++-525B80?style=for-the-badge&logo=cplusplus&logoColor=DF96A1" />
-  <img src="https://img.shields.io/badge/PHP-525B80?style=for-the-badge&logo=php&logoColor=DF96A1" />
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=A3B1CF&center=true&vCenter=true&width=500&height=40&lines=%3E+GITHUB+STATS" alt="GitHub Stats and Trophies" />
+</h2>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=zieclu"><img src="https://www.gitskins.com/api/section/stats?username=zieclu&theme=github-dark&mode=dark" alt="zieclu's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=zieclu&theme=nightowl&hide_border=true&cache_seconds=86400" alt="zieclu's GitHub Streak" width="49%" />
 </p>
 
-### `02.` Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/React-525B80?style=for-the-badge&logo=react&logoColor=C4ABC3" />
-  <img src="https://img.shields.io/badge/Next.js-525B80?style=for-the-badge&logo=nextdotjs&logoColor=C4ABC3" />
-  <img src="https://img.shields.io/badge/HTML5-525B80?style=for-the-badge&logo=html5&logoColor=C4ABC3" />
-  <img src="https://img.shields.io/badge/CSS3-525B80?style=for-the-badge&logo=css3&logoColor=C4ABC3" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-525B80?style=for-the-badge&logo=tailwindcss&logoColor=C4ABC3" />
-  <img src="https://img.shields.io/badge/Bootstrap-525B80?style=for-the-badge&logo=bootstrap&logoColor=C4ABC3" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=zieclu&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=zieclu&theme=github-dark&mode=dark" alt="N's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" alt="zieclu's Activity Graph" />
 </p>
 
-### `03.` Backend & Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-525B80?style=for-the-badge&logo=nodedotjs&logoColor=A3B1CF" />
-  <img src="https://img.shields.io/badge/Express.js-525B80?style=for-the-badge&logo=express&logoColor=A3B1CF" />
-  <img src="https://img.shields.io/badge/MySQL-525B80?style=for-the-badge&logo=mysql&logoColor=A3B1CF" />
-  <img src="https://img.shields.io/badge/PostgreSQL-525B80?style=for-the-badge&logo=postgresql&logoColor=A3B1CF" />
-  <img src="https://img.shields.io/badge/MongoDB-525B80?style=for-the-badge&logo=mongodb&logoColor=A3B1CF" />
-  <img src="https://img.shields.io/badge/Redis-525B80?style=for-the-badge&logo=redis&logoColor=A3B1CF" />
-  <img src="https://img.shields.io/badge/SQLite-525B80?style=for-the-badge&logo=sqlite&logoColor=A3B1CF" />
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=A3B1CF&center=true&vCenter=true&width=500&height=40&lines=%3E+TOOLS" alt="Languages and Tools" />
+</h2>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2000&pause=1000&color=8EA6E0&center=true&vCenter=true&width=460&height=36&repeat=false&lines=%5B+PROGRAMMING+LANGUAGES+%5D" alt="Programming Languages" />
+</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> 
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> 
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> 
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> 
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" />
 </p>
 
-### `04.` DevOps, Cloud & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-525B80?style=for-the-badge&logo=docker&logoColor=DF96A1" />
-  <img src="https://img.shields.io/badge/Kubernetes-525B80?style=for-the-badge&logo=kubernetes&logoColor=DF96A1" />
-  <img src="
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2000&pause=1000&color=8EA6E0&center=true&vCenter=true&width=460&height=36&repeat=false&lines=%5B+FRONTEND+%5D" alt="Frontend" />
+</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" />
+</p>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2000&pause=1000&color=8EA6E0&center=true&vCenter=true&width=460&height=36&repeat=false&lines=%5B+BACKEND+%5D" alt="Backend" />
+</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" />
+</p>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2000&pause=1000&color=8EA6E0&center=true&vCenter=true&width=460&height=36&repeat=false&lines=%5B+DATABASE+%5D" alt="Database" />
+</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
+</p>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2000&pause=1000&color=8EA6E0&center=true&vCenter=true&width=460&height=36&repeat=false&lines=%5B+DEVOPS+%26+CLOUD+%5D" alt="DevOps and Cloud" />
+</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" />
+</p>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2000&pause=1000&color=8EA6E0&center=true&vCenter=true&width=460&height=36&repeat=false&lines=%5B+TOOLS+%5D" alt="Tools" />
+</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" />
+</p>
+
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=DF96A1&center=true&vCenter=true&width=500&height=40&lines=%3E+CONNECT" alt="Connect with Me" />
+</h2>
+<p align="center">
+  <a href="https://www.linkedin.com/in/lorraine-angela-nicole-co-3120b1381/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a>
+  <a href="mailto:co.lorraine.angela.nicole@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" />
+</picture>
+
+<div align="center">
+  <!---->
+</div>
+
+<p align="center"><sub>N · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=zieclu">GitSkins</a></sub></p>
