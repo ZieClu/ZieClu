@@ -27,12 +27,8 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=zieclu"><img src="https://www.gitskins.com/api/section/stats?username=zieclu&theme=github-dark&mode=dark" alt="zieclu's GitHub Stats" width="49%" /></a>
   <img src="https://streak-stats.demolab.com/?user=zieclu&theme=nightowl&hide_border=true&cache_seconds=86400" alt="zieclu's GitHub Streak" width="49%" />
 </p>
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=zieclu&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=zieclu&theme=github-dark&mode=dark" alt="N's GitHub Trophies" />
 </p>
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" alt="zieclu's Activity Graph" />
@@ -125,5 +121,8 @@
 <div align="center">
   <!---->
 </div>
+
+<img src="https://i.pinimg.com/originals/45/cc/e1/45cce15f0ebd7427b5aa672abda585e3.gif" width="100%" />
+<p align="center"><sub>▫ ▪ ▫ thanks for stopping by ▫ ▪ ▫</sub></p>
 
 <p align="center"><sub>N · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=zieclu">GitSkins</a></sub></p>
