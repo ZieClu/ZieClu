@@ -44,6 +44,18 @@
 </p>
 
 <h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=A3B1CF&center=true&vCenter=true&width=500&height=40&lines=%3E+REPO" alt="GitHub Repos" />
+</h2>
+<p align="center">
+  <a href="https://github.com/zieclu/it0123-devnet-resource-plan">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=zieclu&repo=AppDev-Final-Project&bg_color=0D1117&title_color=8EA6E0&text_color=9E9DBD&icon_color=DF96A1&border_color=525B80" />
+  </a>
+  <a href="https://github.com/zieclu/AppDev-Final-Project">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=zieclu&repo=it0123-devnet-resource-plan&bg_color=0D1117&title_color=8EA6E0&text_color=9E9DBD&icon_color=DF96A1&border_color=525B80" />
+  </a>
+</p>
+
+<h2 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=A3B1CF&center=true&vCenter=true&width=500&height=40&lines=%3E+TOOLS" alt="Languages and Tools" />
 </h2>
 
@@ -125,6 +137,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" />
 </picture>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=zieclu&label=VISITORS&color=525B80&style=for-the-badge" />
+</p>
 
 <div align="center">
   <!---->
