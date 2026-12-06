@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=1200&color=8EA6E0&center=true&vCenter=true&width=700&height=70&lines=Hello!+I'm+Zie!;Welcome+to+my+lil+corner!" alt="Hello! I'm Zie!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=1200&color=8EA6E0&center=true&vCenter=true&width=700&height=70&lines=Hello!+I'm+N!;Welcome+to+my+lil+corner!" alt="Hello! I'm N!" />
 </h1>
 
 <img src="https://i.pinimg.com/originals/f9/57/6f/f9576fca9fc8ef79976a1d6327bbe9ae.gif" alt="Banner" width="100%" />
@@ -14,7 +14,7 @@
 
 <p align="center">
   <i>Building with AI, one late night at a time.</i><br/>
-  <sub>Neural nets, coffee, and a quiet desk 🌙</sub>
+  <sub>Neural nets, coffee, and a quiet desk 🌙</sub></br></br>
 </p>
 
 <p align="center">
@@ -23,6 +23,39 @@
   </a>
 </p>
 
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2000&pause=1000&color=8EA6E0&center=true&vCenter=true&width=460&height=36&repeat=false&lines=%5B+LEADERSHIP+%26+HONORS+%5D" alt="Leadership and Honors" />
+</h3>
+
+<div align="center">
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="50"><sub> </sub></th>
+      <th align="left" width="460"><sub>ROLE / ACHIEVEMENT</sub></th>
+      <th align="center" width="170"><sub>STATUS</sub></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">✦</td>
+      <td><b>FEU President's Scholarship</b><br/><sub><i>Scholar</i> · FEU Institute of Technology</sub></td>
+      <td align="center"><code>ACTIVE</code><br/><sub>2024 – Present</sub></td>
+    </tr>
+    <tr>
+      <td align="center">✦</td>
+      <td><b>Public Relations Officer</b><br/><sub><i>FEU Tech ACM</i> · Oversaw announcements, social media, and partner relations</sub></td>
+      <td align="center"><code>ACTIVE</code><br/><sub>2026 – Present</sub></td>
+    </tr>
+    <tr>
+      <td align="center">✦</td>
+      <td><b>Events Junior Officer</b><br/><sub><i>FEU Tech ACM</i> · Helped plan, organize, and run events for members</sub></td>
+      <td align="center"><code>COMPLETED</code><br/><sub>2024 – 2025</sub></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
 <p align="center">
   <sub>▫ ▪ ▫ ─────── ✦ ─────── ▫ ▪ ▫</sub>
 </p>
@@ -30,6 +63,7 @@
 <h2 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=A3B1CF&center=true&vCenter=true&width=500&height=40&lines=%3E+GITHUB+STATS" alt="GitHub Stats and Trophies" />
 </h2>
+
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=zieclu&show_icons=true&bg_color=1E2235&title_color=8EA6E0&text_color=9E9DBD&icon_color=DF96A1&ring_color=C4ABC3&border_color=525B80&border_radius=0&hide_title=false&custom_title=PLAYER+STATS&include_all_commits=true&count_private=true&rank_icon=github" width="49%" />
 </p>
