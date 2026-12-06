@@ -31,14 +31,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=60000&color=A3B1CF&center=true&vCenter=true&width=500&height=40&lines=%3E+GITHUB+STATS" alt="GitHub Stats and Trophies" />
 </h2>
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=zieclu"><img src="https://www.gitskins.com/api/section/stats?username=zieclu&theme=github-dark&mode=dark" alt="zieclu's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=zieclu&theme=nightowl&hide_border=true&cache_seconds=86400" alt="zieclu's GitHub Streak" width="49%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=zieclu&show_icons=true&bg_color=1E2235&title_color=8EA6E0&text_color=9E9DBD&icon_color=DF96A1&ring_color=C4ABC3&border_color=525B80&border_radius=0&hide_title=false&custom_title=PLAYER+STATS&include_all_commits=true&count_private=true&rank_icon=github" width="49%" />
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=zieclu&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zieclu&layout=donut&bg_color=1E2235&title_color=8EA6E0&text_color=9E9DBD&border_color=525B80&border_radius=0&custom_title=TOP+SKILLS&langs_count=6" width="49%" />
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=zieclu&theme=github-dark&mode=dark" alt="zieclu's Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=zieclu&background=1E2235&border=525B80&stroke=525B80&ring=8EA6E0&fire=DF96A1&currStreakNum=A3B1CF&sideNums=A3B1CF&currStreakLabel=8EA6E0&sideLabels=9E9DBD&dates=9E9DBD&border_radius=0" width="49%" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=zieclu&bg_color=1E2235&color=9E9DBD&line=8EA6E0&point=DF96A1&area=true&area_color=8EA6E0&hide_border=true&custom_title=ACTIVITY+LOG" width="100%" />
 </p>
 
 <h2 align="center">
